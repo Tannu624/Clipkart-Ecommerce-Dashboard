@@ -4,7 +4,8 @@ A single-page **Power BI retail sales dashboard** built using a CSV dataset orig
 
 ## 📊 Dashboard Preview
 
-![CITYKART Power BI Dashboard](screenshots/dashboard_overview.png)
+<img width="1167" height="665" alt="Dashboard_overview" src="https://github.com/user-attachments/assets/c7ce5437-b486-4241-a067-a252649b4bc7" />
+
 
 > Add your dashboard screenshot to the repository at `screenshots/dashboard_overview.png`.
 
